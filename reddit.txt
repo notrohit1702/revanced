@@ -25,7 +25,6 @@
 "settings_in_sidebar": false,
 "share_link_domain": "vxreddit",
 "show_flairs_in_home_feed": true,
-"show_post_text_in_feed": true,
 "swipe_up_for_comments": true,
 "theme_dark": "pure_black",
 "theme_dark_secondary": "pure_black",
