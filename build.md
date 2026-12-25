@@ -4,10 +4,9 @@ YouTube: 21.35.448
 
 Install [MicroG RE](https://github.com/MorpheApp/MicroG-RE/releases) for YouTube and YouTube Music.
   
-> Patches: `MorpheApp/patches-2.7.0.mpp`  
-> [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
+> Patches: `crimera/patches-3.13.0.mpp`  
+> [Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0)
 
-> CLI: `MorpheApp/morphe-desktop-2.8.0-all.jar`    
-
-Skipped:  
-> Patches: `crimera/patches-3.12.0.mpp`    
+> CLI: `MorpheApp/morphe-desktop-2.8.0-all.jar`  
+> Patches: `MorpheApp/patches-2.8.0.mpp`  
+> [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)  
